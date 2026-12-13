@@ -6415,7 +6415,7 @@ html[dir='rtl'] [role='switch'] { direction: ltr; }
 
 /* Menus render on the LTR chat page; right-align every menu item so Persian
    labels sit at the right edge with their icon beside them. */
-[role='menuitem'] { direction: rtl; justify-content: flex-end; }
+[role='menuitem'] { direction: rtl; justify-content: flex-start; }
 
 /* In-app toasts inherit the chat page's LTR direction; Persian toast and
    alert text must render RTL regardless of the page it appears on. */
@@ -7065,6 +7065,14 @@ export default {
     const HARD_NORM = {}
     for (const [k, v] of Object.entries(HARD_FA)) HARD_NORM[normFa(k)] = v
     const SUB_FA = {
+    "Hidden, not muted": "پنهان، نه بی‌صدا",
+    "Removes this agent from your chat list only.": "این عامل را فقط از فهرست گفتگوی شما حذف می‌کند.",
+    "Its chats stay in search, and it keeps working.": "گفتگوهایش در جستجو می‌مانند و به کارش ادامه می‌دهد.",
+    "Notifications still come through.": "اعلان‌ها همچنان می‌رسند.",
+    "like an approval or a failed routine, a dot shows under": "مثل تأیید یک کار یا روتین ناموفق، نقطه‌ای زیر",
+    "Undo anytime from Hidden agents at the bottom of your chat list.": "هر وقت خواستید، از بخش عامل‌های پنهان در پایین فهرست گفتگو برگردانید.",
+    "Hidden agents": "عامل‌های پنهان",
+
     "Logins stay shared with the main agent (not copied)": "ورودها با عامل اصلی مشترک می‌مانند (کپی نمی‌شوند)",
     "so token refreshes never invalidate each other.": "، پس تمدید توکن‌ها هیچ‌کدام را باطل نمی‌کند.",
     "If the new agent starts from another agent that has its own logins": "اگر عامل جدید از عامل دیگری با ورودهای خودش شروع شود",
@@ -7326,7 +7334,7 @@ export default {
             const mt = mi.textContent || ''
             const mFa = (mt.match(/[\u0600-\u06FF]/g) || []).length
             const mLat = (mt.match(/[A-Za-z]/g) || []).length
-            if (mFa > 0 && mFa >= mLat) { mi.setAttribute('dir', 'rtl'); mi.style.justifyContent = 'flex-end' }
+            if (mFa > 0 && mFa >= mLat) { mi.setAttribute('dir', 'rtl'); mi.style.justifyContent = 'flex-start' }
           }
           const lab = el.closest && el.closest('label')
           if (lab && lab.getAttribute('dir') !== 'rtl') lab.setAttribute('dir', 'rtl')
