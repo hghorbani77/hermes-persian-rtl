@@ -6760,6 +6760,11 @@ export default {
      * pack can never reach them. Translate those exact labels at runtime,
      * outside chat content/code. Layout/dir stay LTR (rtl:false pack). */
     const HARD_FA = {
+    "Chats": "گفتگوها",
+    "Agents": "عامل‌ها",
+    "Library": "کتابخانه",
+    "Resize or collapse sidebar": "تغییر اندازه یا جمع‌کردن نوار کناری",
+
     "Actions": "اقدام‌ها",
     "Things it can do, like search the web or run code": "کارهایی که می‌تواند انجام دهد، مثل جستجو در وب یا اجرای کد",
     "Plugins": "افزونه‌ها",
