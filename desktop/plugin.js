@@ -6760,6 +6760,9 @@ export default {
      * pack can never reach them. Translate those exact labels at runtime,
      * outside chat content/code. Layout/dir stay LTR (rtl:false pack). */
     const HARD_FA = {
+    "Themes, scale, fonts, chat details and window layout": "پوسته‌ها، مقیاس، فونت‌ها، جزئیات گفتگو و چیدمان پنجره",
+    "Unarchive chats or delete them permanently": "از بایگانی خارج کنید یا برای همیشه حذفشان کنید.",
+
     "Spacing": "فاصله‌گذاری",
     "How much room rows take in lists and the sidebar": "هر ردیف در فهرست‌ها و نوار کناری چقدر فضا بگیرد.",
     "Reading width": "عرض خواندن",
@@ -7129,6 +7132,9 @@ export default {
     const HARD_NORM = {}
     for (const [k, v] of Object.entries(HARD_FA)) HARD_NORM[normFa(k)] = v
     const SUB_FA = {
+    "Themes, scale, fonts, chat details and window layout": "پوسته‌ها، مقیاس، فونت‌ها، جزئیات گفتگو و چیدمان پنجره",
+    "Unarchive chats or delete them permanently": "از بایگانی خارج کنید یا برای همیشه حذفشان کنید.",
+
     "How much room rows take in lists and the sidebar": "هر ردیف در فهرست‌ها و نوار کناری چقدر فضا بگیرد.",
     "How wide chat messages and the composer stretch on large monitors": "پیام‌های گفتگو و کادر پیام در نمایشگرهای بزرگ چقدر کش بیایند.",
     "Navigation bars along the right edge of a conversation": "نوارهای ناوبری در لبهٔ راست یک گفتگو.",
