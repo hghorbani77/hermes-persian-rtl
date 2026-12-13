@@ -6760,6 +6760,15 @@ export default {
      * pack can never reach them. Translate those exact labels at runtime,
      * outside chat content/code. Layout/dir stay LTR (rtl:false pack). */
     const HARD_FA = {
+    "Hidden, not muted": "پنهان، نه بی‌صدا",
+    "Removes this agent from your chat list only.": "این عامل را فقط از فهرست گفتگوی شما حذف می‌کند.",
+    "Its chats stay in search, and it keeps working.": "گفتگوهایش در جستجو می‌مانند و به کارش ادامه می‌دهد.",
+    "Notifications still come through.": "اعلان‌ها همچنان می‌رسند.",
+    "✓ Notifications still come through.": "✓ اعلان‌ها همچنان می‌رسند.",
+    "If it needs you, like an approval or a failed routine, a dot shows under Hidden agents.": "اگر به شما نیاز داشته باشد، مثل تأیید یک کار یا روتین ناموفق، نقطه‌ای زیر عامل‌های پنهان نمایش داده می‌شود.",
+    "Undo anytime from Hidden agents at the bottom of your chat list.": "هر وقت خواستید، از بخش عامل‌های پنهان در پایین فهرست گفتگو برگردانید.",
+    "Hidden agents": "عامل‌های پنهان",
+
     "New section...": "بخش جدید...",
     "New section…": "بخش جدید…",
     "New section": "بخش جدید",
