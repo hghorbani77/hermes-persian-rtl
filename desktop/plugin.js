@@ -6760,6 +6760,31 @@ export default {
      * pack can never reach them. Translate those exact labels at runtime,
      * outside chat content/code. Layout/dir stay LTR (rtl:false pack). */
     const HARD_FA = {
+    "Text": "متن",
+    "Interface scale": "مقیاس رابط کاربری",
+    "Sizes menus and controls. Ctrl/Cmd + and – work too.": "منوها و کنترل‌ها را تغییر اندازه می‌دهد. Ctrl/Cmd + و – هم کار می‌کند.",
+    "Sizes menus and controls. Ctrl/Cmd + and – work too": "منوها و کنترل‌ها را تغییر اندازه می‌دهد. Ctrl/Cmd + و – هم کار می‌کند.",
+    "Text direction": "جهت متن",
+    "Auto follows each paragraph's first letter. Code stays left-to-right": "خودکار از اولین حرف هر پاراگراف پیروی می‌کند. کد چپ‌به‌راست می‌ماند.",
+    "Auto follows each paragraph’s first letter. Code stays left-to-right": "خودکار از اولین حرف هر پاراگراف پیروی می‌کند. کد چپ‌به‌راست می‌ماند.",
+    "Chat": "گفتگو",
+    "Tool calls": "فراخوانی ابزارها",
+    "Simple hides raw payloads; Technical shows full input and output": "ساده داده‌های خام را پنهان می‌کند؛ فنی ورودی و خروجی کامل را نشان می‌دهد.",
+    "Hide code diffs": "پنهان‌کردن تفاوت‌های کد",
+    "Show file edits as a one-line summary of lines added and removed.": "ویرایش‌های فایل را به‌صورت خلاصهٔ یک‌خطی از خطوط اضافه و حذف‌شده نمایش می‌دهد.",
+    "Collapse thinking": "جمع‌کردن استدلال",
+    "Keep Hermes's reasoning tucked away until you open it": "استدلال هرمس را تا وقتی بازش کنید پنهان نگه می‌دارد.",
+    "Keep Hermes’s reasoning tucked away until you open it": "استدلال هرمس را تا وقتی بازش کنید پنهان نگه می‌دارد.",
+    "Link previews": "پیش‌نمایش لینک‌ها",
+    "Rich embeds from sites like YouTube and X": "جاسازی غنی از سایت‌هایی مثل YouTube و X",
+    "Message reactions": "واکنش‌های پیام",
+    "Emoji tapbacks on messages, both ways": "واکنش‌های ایموجی روی پیام‌ها، در هر دو جهت",
+    "Message bubble transparency": "شفافیت حباب پیام",
+    "Solid at 0%; outline only at 100%": "در ۰٪ کاملاً توپر؛ فقط در ۱۰۰٪ فقط خط دور",
+    "Layout": "چیدمان",
+    "The quick brown fox jumps over the lazy dog. 0123456789": "روباه قهوه‌ای سریع از روی سگ تنبل می‌پرد. ۰۱۲۳۴۵۶۷۸۹",
+    "The quick brown fox jumps over the lazy dog 0123456789": "روباه قهوه‌ای سریع از روی سگ تنبل می‌پرد ۰۱۲۳۴۵۶۷۸۹",
+
     "New chat with this agent": "گفتگوی جدید با این عامل",
 
     "Hidden, not muted": "پنهان، نه بی‌صدا",
@@ -7067,6 +7092,10 @@ export default {
     const HARD_NORM = {}
     for (const [k, v] of Object.entries(HARD_FA)) HARD_NORM[normFa(k)] = v
     const SUB_FA = {
+    "پیش‌نمایشتندپایی از پیش سگ چابک می‌گذرد": "پیش‌نمایش: روباه قهوه‌ای سریع از روی سگ تنبل می‌پرد",
+    "file edits as a one-line summary of lines added and removed": "ویرایش‌های فایل به‌صورت خلاصهٔ یک‌خطی از خطوط اضافه و حذف‌شده",
+    "Sizes menus and controls.": "منوها و کنترل‌ها را تغییر اندازه می‌دهد.",
+
     "Hidden, not muted": "پنهان، نه بی‌صدا",
     "Removes this agent from your chat list only.": "این عامل را فقط از فهرست گفتگوی شما حذف می‌کند.",
     "Its chats stay in search, and it keeps working.": "گفتگوهایش در جستجو می‌مانند و به کارش ادامه می‌دهد.",
