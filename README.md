@@ -52,6 +52,8 @@ chmod +x install.sh
 
 Open **Settings → Extensions → Persian RTL** inside Hermes Desktop:
 
+![Persian RTL plugin settings](docs/screenshot-settings.png)
+
 | Option | Description |
 | --- | --- |
 | UI language | Enable the Persian language pack and RTL text direction |

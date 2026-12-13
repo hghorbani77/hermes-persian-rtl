@@ -51,6 +51,8 @@ chmod +x install.sh
 
 داخل هرمس دسکتاپ برو به **تنظیمات → افزونه‌ها → Persian RTL**:
 
+![تنظیمات افزونهٔ Persian RTL](docs/screenshot-settings.png)
+
 <table dir="rtl">
 <thead>
 <tr><th align="right">گزینه</th><th align="right">توضیح</th></tr>
