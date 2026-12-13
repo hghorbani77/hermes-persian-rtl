@@ -6760,6 +6760,22 @@ export default {
      * pack can never reach them. Translate those exact labels at runtime,
      * outside chat content/code. Layout/dir stay LTR (rtl:false pack). */
     const HARD_FA = {
+    "Actions": "اقدام‌ها",
+    "Things it can do, like search the web or run code": "کارهایی که می‌تواند انجام دهد، مثل جستجو در وب یا اجرای کد",
+    "Plugins": "افزونه‌ها",
+    "Extra features from Hermes Market": "امکانات اضافه از بازار هرمس",
+    "Website logins": "ورود به وب‌سایت‌ها",
+    "Sites it can sign in to in the built-in browser": "سایت‌هایی که می‌تواند در مرورگر داخلی واردشان شود",
+    "Chat apps": "اپ‌های گفتگو",
+    "Talk to it from Telegram, Discord or Slack": "از طریق تلگرام، دیسکورد یا اسلک با آن صحبت کنید",
+    "Not set up": "تنظیم نشده",
+    "Tasks it runs on a schedule": "کارهایی که طبق برنامه اجرا می‌کند",
+    "Ask before acting": "پرسیدن قبل از اقدام",
+    "When it checks with you first": "وقتی ابتدا با شما چک می‌کند",
+    "Smart": "هوشمند",
+    "Workspace": "فضای کاری",
+    "Runtime & limits": "زمان اجرا و محدودیت‌ها",
+
     "Themes, scale, fonts, chat details and window layout": "پوسته‌ها، مقیاس، فونت‌ها، جزئیات گفتگو و چیدمان پنجره",
     "Unarchive chats or delete them permanently": "از بایگانی خارج کنید یا برای همیشه حذفشان کنید.",
 
@@ -7132,6 +7148,15 @@ export default {
     const HARD_NORM = {}
     for (const [k, v] of Object.entries(HARD_FA)) HARD_NORM[normFa(k)] = v
     const SUB_FA = {
+    "Things it can do, like search the web or run code": "کارهایی که می‌تواند انجام دهد، مثل جستجو در وب یا اجرای کد",
+    "Extra features from Hermes Market": "امکانات اضافه از بازار هرمس",
+    "Sites it can sign in to in the built-in browser": "سایت‌هایی که می‌تواند در مرورگر داخلی واردشان شود",
+    "Talk to it from Telegram, Discord or Slack": "از طریق تلگرام، دیسکورد یا اسلک با آن صحبت کنید",
+    "Tasks it runs on a schedule": "کارهایی که طبق برنامه اجرا می‌کند",
+    "When it checks with you first": "وقتی ابتدا با شما چک می‌کند",
+    "DEFAULT AGENT": "عامل پیش‌فرض",
+    " routines": " روتین",
+
     "Themes, scale, fonts, chat details and window layout": "پوسته‌ها، مقیاس، فونت‌ها، جزئیات گفتگو و چیدمان پنجره",
     "Unarchive chats or delete them permanently": "از بایگانی خارج کنید یا برای همیشه حذفشان کنید.",
 
