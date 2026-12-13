@@ -6761,6 +6761,28 @@ export default {
      * outside chat content/code. Layout/dir stay LTR (rtl:false pack). */
     const HARD_FA = {
     "Text": "متن",
+    "Chat": "گفتگو",
+    "Layout": "چیدمان",
+    "Interface scale": "مقیاس رابط کاربری",
+    "Sizes menus and controls. Ctrl/Cmd + and - work too": "اندازهٔ منوها و کنترل‌ها را تغییر می‌دهد. Ctrl/Cmd + و - هم کار می‌کنند.",
+    "Text direction": "جهت متن",
+    "Auto follows each paragraph's first letter. Code stays left-to-right": "خودکار از اولین حرف هر پاراگراف پیروی می‌کند. کد چپ‌به‌راست می‌ماند.",
+    "Auto follows each paragraph’s first letter. Code stays left-to-right": "خودکار از اولین حرف هر پاراگراف پیروی می‌کند. کد چپ‌به‌راست می‌ماند.",
+    "Tool calls": "فراخوانی‌های ابزار",
+    "Simple hides raw payloads; Technical shows full input and output": "ساده داده‌های خام را پنهان می‌کند؛ فنی ورودی و خروجی کامل را نشان می‌دهد.",
+    "Hide code diffs": "پنهان‌کردن تفاوت‌های کد",
+    "Shows file edits as a one-line summary of lines added and removed": "ویرایش‌های فایل را به‌صورت خلاصهٔ یک‌خطی از خطوط اضافه و حذف‌شده نشان می‌دهد.",
+    "Collapse thinking": "جمع‌کردن تفکر",
+    "Keep Hermes's reasoning tucked away until you open it": "استدلال هرمس را تا وقتی بازش کنید پنهان نگه می‌دارد.",
+    "Link previews": "پیش‌نمایش پیوندها",
+    "Rich embeds from sites like YouTube and X": "جاسازی‌های غنی از سایت‌هایی مثل YouTube و X",
+    "Message reactions": "واکنش به پیام‌ها",
+    "Emoji tapbacks on messages, both ways": "واکنش‌های ایموجی روی پیام‌ها، در هر دو جهت",
+    "Message bubble transparency": "شفافیت حباب پیام",
+    "Solid at 0%; outline only at 100%": "در 0% توپر؛ فقط در 100% خط دور",
+    "پیش‌نمایش‌فونت تندپایی از پیش سگ چابک می‌گذرد. ۰۱۲۳۴۵۶۷۸۹": "پیش‌نمایش فونت: روباه قهوه‌ای سریع از روی سگ تنبل می‌پرد. ۰۱۲۳۴۵۶۷۸۹",
+
+    "Text": "متن",
     "Interface scale": "مقیاس رابط کاربری",
     "Sizes menus and controls. Ctrl/Cmd + and – work too.": "منوها و کنترل‌ها را تغییر اندازه می‌دهد. Ctrl/Cmd + و – هم کار می‌کند.",
     "Sizes menus and controls. Ctrl/Cmd + and – work too": "منوها و کنترل‌ها را تغییر اندازه می‌دهد. Ctrl/Cmd + و – هم کار می‌کند.",
@@ -7092,6 +7114,17 @@ export default {
     const HARD_NORM = {}
     for (const [k, v] of Object.entries(HARD_FA)) HARD_NORM[normFa(k)] = v
     const SUB_FA = {
+    "Sizes menus and controls.": "اندازهٔ منوها و کنترل‌ها را تغییر می‌دهد.",
+    "Auto follows each paragraph": "خودکار از اولین حرف هر پاراگراف پیروی می‌کند.",
+    "Code stays left-to-right": "کد چپ‌به‌راست می‌ماند.",
+    "Simple hides raw payloads;": "ساده داده‌های خام را پنهان می‌کند؛",
+    "Technical shows full input and output": "فنی ورودی و خروجی کامل را نشان می‌دهد.",
+    "file edits as a one-line summary of lines added and removed": "ویرایش‌های فایل را به‌صورت خلاصهٔ یک‌خطی از خطوط اضافه و حذف‌شده نشان می‌دهد",
+    "reasoning tucked away until you open it": "استدلال را تا وقتی بازش کنید پنهان نگه می‌دارد",
+    "Rich embeds from sites like YouTube and X": "جاسازی‌های غنی از سایت‌هایی مثل YouTube و X",
+    "Emoji tapbacks on messages, both ways": "واکنش‌های ایموجی روی پیام‌ها، در هر دو جهت",
+    "Solid at 0%; outline only at 100%": "در 0% توپر؛ فقط در 100% خط دور",
+
     "پیش‌نمایشتندپایی از پیش سگ چابک می‌گذرد": "پیش‌نمایش: روباه قهوه‌ای سریع از روی سگ تنبل می‌پرد",
     "file edits as a one-line summary of lines added and removed": "ویرایش‌های فایل به‌صورت خلاصهٔ یک‌خطی از خطوط اضافه و حذف‌شده",
     "Sizes menus and controls.": "منوها و کنترل‌ها را تغییر اندازه می‌دهد.",
