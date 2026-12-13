@@ -7340,6 +7340,16 @@ export default {
           }
           const lab = el.closest && el.closest('label')
           if (lab && lab.getAttribute('dir') !== 'rtl') lab.setAttribute('dir', 'rtl')
+          if (txt.includes('✓') || txt.includes('✔')) {
+            let row = el
+            for (let i = 0; i < 3 && row && row.parentElement; i++) {
+              const par = row.parentElement
+              const disp = getComputedStyle(par).display || ''
+              if (disp.includes('flex') || disp.includes('grid')) { row = par; break }
+              row = par
+            }
+            if (row && row !== document.body) { row.setAttribute('dir', 'rtl'); row.style.justifyContent = 'flex-start' }
+          }
         }
       }
       document.querySelectorAll('div,span,p').forEach(el => {
