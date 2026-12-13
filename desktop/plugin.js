@@ -6760,6 +6760,21 @@ export default {
      * pack can never reach them. Translate those exact labels at runtime,
      * outside chat content/code. Layout/dir stay LTR (rtl:false pack). */
     const HARD_FA = {
+    "Spacing": "فاصله‌گذاری",
+    "How much room rows take in lists and the sidebar": "هر ردیف در فهرست‌ها و نوار کناری چقدر فضا بگیرد.",
+    "Reading width": "عرض خواندن",
+    "How wide chat messages and the composer stretch on large monitors": "پیام‌های گفتگو و کادر پیام در نمایشگرهای بزرگ چقدر کش بیایند.",
+    "Full": "کامل",
+    "Wide": "گسترده",
+    "Comfortable": "راحت",
+    "Thread timeline": "خط زمانی گفتگو",
+    "Navigation bars along the right edge of a conversation": "نوارهای ناوبری در لبهٔ راست یک گفتگو.",
+    "Model pricing": "قیمت‌گذاری مدل",
+    "Shows per-million-token prices in the model picker": "قیمت هر میلیون توکن را در انتخاب‌گر مدل نشان می‌دهد.",
+    "Welcome screen": "صفحهٔ خوش‌آمد",
+    "Wordmark and prompt on an empty chat": "لوگو و راهنما در گفتگوی خالی.",
+    "Keep Hermes’s reasoning tucked away until you open it": "استدلال هرمس را تا وقتی بازش کنید پنهان نگه می‌دارد.",
+
     "Text": "متن",
     "Chat": "گفتگو",
     "Layout": "چیدمان",
@@ -7114,6 +7129,13 @@ export default {
     const HARD_NORM = {}
     for (const [k, v] of Object.entries(HARD_FA)) HARD_NORM[normFa(k)] = v
     const SUB_FA = {
+    "How much room rows take in lists and the sidebar": "هر ردیف در فهرست‌ها و نوار کناری چقدر فضا بگیرد.",
+    "How wide chat messages and the composer stretch on large monitors": "پیام‌های گفتگو و کادر پیام در نمایشگرهای بزرگ چقدر کش بیایند.",
+    "Navigation bars along the right edge of a conversation": "نوارهای ناوبری در لبهٔ راست یک گفتگو.",
+    "per-million-token prices in the model picker": "قیمت هر میلیون توکن در انتخاب‌گر مدل",
+    "Wordmark and prompt on an empty chat": "لوگو و راهنما در گفتگوی خالی.",
+    "Keep Hermes’s reasoning tucked away until you open it": "استدلال هرمس را تا وقتی بازش کنید پنهان نگه می‌دارد.",
+
     "Sizes menus and controls.": "اندازهٔ منوها و کنترل‌ها را تغییر می‌دهد.",
     "Auto follows each paragraph": "خودکار از اولین حرف هر پاراگراف پیروی می‌کند.",
     "Code stays left-to-right": "کد چپ‌به‌راست می‌ماند.",
