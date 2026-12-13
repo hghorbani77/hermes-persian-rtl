@@ -6756,6 +6756,20 @@ export default {
      * pack can never reach them. Translate those exact labels at runtime,
      * outside chat content/code. Layout/dir stay LTR (rtl:false pack). */
     const HARD_FA = {
+    "Logins stay shared with the main agent (not copied), so token refreshes never invalidate each other. If the new agent starts from another agent that has its own logins (the agent it clones, or for a fresh agent, the named agent creating it), it gets a copy of those instead. API keys are copied either way. Uncheck for an isolated copy. Subscription logins that can't be copied are read from the main agent instead, unless the copy has its own saved login for that provider.": "ورودها با عامل اصلی مشترک می‌مانند (کپی نمی‌شوند)، پس تمدید توکن‌ها هیچ‌کدام را باطل نمی‌کند. اگر عامل جدید از عامل دیگری با ورودهای خودش شروع شود (عاملی که از آن کپی می‌شود، یا برای عامل تازه، عامل نام‌برده‌ای که آن را می‌سازد)، به‌جای آن کپیِ آن ورودها را دریافت می‌کند. کلیدهای API در هر صورت کپی می‌شوند. برای کپی جدا، تیک را بردارید. ورودهای اشتراکی که قابل کپی نیستند به‌جای آن از عامل اصلی خوانده می‌شوند، مگر این‌که کپی برای آن ارائه‌دهنده ورود ذخیره‌شدهٔ خودش را داشته باشد.",
+    "View and manage agent": "مشاهده و مدیریت عامل",
+    "New project": "پروژهٔ جدید",
+    "Open in new tab": "باز کردن در تب جدید",
+    "Open recent session": "باز کردن جلسهٔ اخیر",
+    "Pin to top": "سنجاق به بالا",
+    "Edit...": "ویرایش...",
+    "Manage groups...": "مدیریت گروه‌ها...",
+    "Move to section": "انتقال به بخش",
+    "Open Screen": "باز کردن Screen",
+    "Auto-open Screen": "بازکردن خودکار Screen",
+    "Activity notifications": "اعلان‌های فعالیت",
+    "Hide from chat list": "پنهان از فهرست گفتگو",
+
     "Pick 2–6 agents.": "۲ تا ۶ عامل انتخاب کنید.",
     "Membership is saved with this group chat on its computer.": "عضویت همراه این گفتگوی گروهی روی رایانه‌اش ذخیره می‌شود.",
     "Search agents to add": "جستجوی عامل برای افزودن",
@@ -7008,6 +7022,13 @@ export default {
     const HARD_NORM = {}
     for (const [k, v] of Object.entries(HARD_FA)) HARD_NORM[normFa(k)] = v
     const SUB_FA = {
+    "Logins stay shared with the main agent (not copied)": "ورودها با عامل اصلی مشترک می‌مانند (کپی نمی‌شوند)",
+    "so token refreshes never invalidate each other.": "، پس تمدید توکن‌ها هیچ‌کدام را باطل نمی‌کند.",
+    "If the new agent starts from another agent that has its own logins": "اگر عامل جدید از عامل دیگری با ورودهای خودش شروع شود",
+    "it gets a copy of those instead.": "به‌جای آن کپیِ آن ورودها را دریافت می‌کند.",
+    "API keys are copied either way.": "کلیدهای API در هر صورت کپی می‌شوند.",
+    "Uncheck for an isolated copy.": "برای کپی جدا، تیک را بردارید.",
+
       'This device': 'این دستگاه',
       'Import agent from file': 'درون‌ریزی عامل از فایل',
       'Not connected': 'متصل‌نشده',
@@ -7257,6 +7278,15 @@ export default {
             const inlineOnly = [...blk.children].every(c => ['SPAN','B','STRONG','EM','I','A','SMALL','BR'].includes(c.tagName))
             if (bFa >= bLat && bFa > 0 && inlineOnly) { blk.setAttribute('dir', 'rtl'); blk.style.unicodeBidi = 'normal' }
           }
+          const mi = el.closest && el.closest('[role="menuitem"]')
+          if (mi && mi.getAttribute('dir') !== 'rtl') {
+            const mt = mi.textContent || ''
+            const mFa = (mt.match(/[\u0600-\u06FF]/g) || []).length
+            const mLat = (mt.match(/[A-Za-z]/g) || []).length
+            if (mFa > 0 && mFa >= mLat) { mi.setAttribute('dir', 'rtl'); mi.style.justifyContent = 'flex-end' }
+          }
+          const lab = el.closest && el.closest('label')
+          if (lab && lab.getAttribute('dir') !== 'rtl') lab.setAttribute('dir', 'rtl')
         }
       }
       document.querySelectorAll('div,span,p').forEach(el => {
