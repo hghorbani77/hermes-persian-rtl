@@ -73,10 +73,7 @@ chmod +x install.sh
 <tr><th align="right">فونت</th><th align="right">مجوز</th><th align="right">داخل بسته هست؟</th></tr>
 </thead>
 <tbody>
-<tr><td align="right">وزیرمتن (Vazirmatn)</td><td align="right">SIL OFL 1.1</td><td align="right">بله</td></tr>
-<tr><td align="right">شبنم (Shabnam)</td><td align="right">SIL OFL 1.1</td><td align="right">بله</td></tr>
-<tr><td align="right">ساحل (Sahel)</td><td align="right">SIL OFL 1.1</td><td align="right">بله</td></tr>
-<tr><td align="right">آراد (Arad)</td><td align="right">SIL OFL 1.1</td><td align="right">بله</td></tr>
+<tr><td align="right">وزیرمتن، شبنم، ساحل، آراد</td><td align="right">SIL OFL 1.1</td><td align="right">بله — به‌صورت WOFF2 داخل <code dir="ltr">desktop/plugin.js</code></td></tr>
 <tr><td align="right">ایران‌سنس (IRANSans)</td><td align="right">تجاری (متعلق به سازنده)</td><td align="right">نه — اول روی سیستم نصبش کن</td></tr>
 </tbody>
 </table>

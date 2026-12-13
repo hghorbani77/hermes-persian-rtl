@@ -66,10 +66,7 @@ Open **Settings → Extensions → Persian RTL** inside Hermes Desktop:
 
 | Font | License | Bundled |
 | --- | --- | --- |
-| Vazirmatn | SIL OFL 1.1 | Yes |
-| Shabnam | SIL OFL 1.1 | Yes |
-| Sahel | SIL OFL 1.1 | Yes |
-| Arad | SIL OFL 1.1 | Yes |
+| Vazirmatn · Shabnam · Sahel · Arad | SIL OFL 1.1 | Yes — embedded as WOFF2 in `desktop/plugin.js` |
 | IRANSans | Commercial (by the author) | No — install it on your system first |
 
 All bundled fonts are embedded as WOFF2 inside `desktop/plugin.js`; the OFL text is in `fonts/OFL.txt`. Code in this repository is MIT-licensed (see `LICENSE`), fonts remain under their own OFL licenses.
