@@ -54,13 +54,13 @@ Open **Settings → Extensions → Persian RTL** inside Hermes Desktop:
 
 | Option | Description |
 | --- | --- |
-| زبان رابط فارسی | Enable the Persian language pack and RTL text direction |
-| فونت فارسی | Apply the selected Persian font instead of the theme font |
-| فونت رابط | Vazirmatn / Shabnam / Sahel / Arad (bundled) or IRANSans (system-installed) |
-| دامنه فونت | Apply the font to chat text only, or to the whole app |
-| اندازه متن / اندازه فونت کد | Independent prose and code sizes |
-| چیپ نوار وضعیت | Show the language chip in the status bar |
-| کلید @ فارسی | Persian-layout Shift+2 fix |
+| UI language | Enable the Persian language pack and RTL text direction |
+| Persian font | Apply the selected Persian font instead of the theme font |
+| UI font | Vazirmatn / Shabnam / Sahel / Arad (bundled) or IRANSans (system-installed) |
+| Font scope | Apply the font to chat text only, or to the whole app |
+| Text size / Code size | Independent prose and code sizes |
+| Status-bar chip | Show the language chip in the status bar |
+| Persian @ key | Persian-layout Shift+2 fix |
 
 ## Fonts & licenses
 

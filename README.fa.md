@@ -51,25 +51,35 @@ chmod +x install.sh
 
 داخل هرمس دسکتاپ برو به **تنظیمات → افزونه‌ها → Persian RTL**:
 
-| گزینه | توضیح |
-| --- | --- |
-| زبان رابط فارسی | فعال‌کردن پک زبان فارسی و جهت راست‌به‌چپ متن |
-| فونت فارسی | اعمال فونت فارسی انتخاب‌شده به‌جای فونت پوسته |
-| فونت رابط | وزیرمتن / شبنم / ساحل / آراد (توکار) یا ایران‌سنس (نصب‌شده روی سیستم) |
-| دامنه فونت | اعمال فونت فقط روی متن گفتگو، یا روی کل برنامه |
-| اندازه متن / اندازه فونت کد | اندازهٔ مستقل برای متن و کد |
-| چیپ نوار وضعیت | نمایش چیپ زبان در نوار وضعیت |
-| کلید @ فارسی | اصلاح Shift+2 در کیبورد فارسی |
+<table dir="rtl">
+<thead>
+<tr><th align="right">گزینه</th><th align="right">توضیح</th></tr>
+</thead>
+<tbody>
+<tr><td align="right">زبان رابط فارسی</td><td align="right">فعال‌کردن پک زبان فارسی و جهت راست‌به‌چپ متن</td></tr>
+<tr><td align="right">فونت فارسی</td><td align="right">اعمال فونت فارسی انتخاب‌شده به‌جای فونت پوسته</td></tr>
+<tr><td align="right">فونت رابط</td><td align="right">وزیرمتن / شبنم / ساحل / آراد (توکار) یا ایران‌سنس (نصب‌شده روی سیستم)</td></tr>
+<tr><td align="right">دامنه فونت</td><td align="right">اعمال فونت فقط روی متن گفتگو، یا روی کل برنامه</td></tr>
+<tr><td align="right">اندازه متن / اندازه فونت کد</td><td align="right">اندازهٔ مستقل برای متن و کد</td></tr>
+<tr><td align="right">چیپ نوار وضعیت</td><td align="right">نمایش چیپ زبان در نوار وضعیت</td></tr>
+<tr><td align="right">کلید @ فارسی</td><td align="right">اصلاح Shift+2 در کیبورد فارسی</td></tr>
+</tbody>
+</table>
 
 ## فونت‌ها و مجوزها
 
-| فونت | مجوز | داخل بسته هست؟ |
-| --- | --- | --- |
-| وزیرمتن (Vazirmatn) | SIL OFL 1.1 | بله |
-| شبنم (Shabnam) | SIL OFL 1.1 | بله |
-| ساحل (Sahel) | SIL OFL 1.1 | بله |
-| آراد (Arad) | SIL OFL 1.1 | بله |
-| ایران‌سنس (IRANSans) | تجاری (متعلق به سازنده) | نه — اول روی سیستم نصبش کن |
+<table dir="rtl">
+<thead>
+<tr><th align="right">فونت</th><th align="right">مجوز</th><th align="right">داخل بسته هست؟</th></tr>
+</thead>
+<tbody>
+<tr><td align="right">وزیرمتن (Vazirmatn)</td><td align="right">SIL OFL 1.1</td><td align="right">بله</td></tr>
+<tr><td align="right">شبنم (Shabnam)</td><td align="right">SIL OFL 1.1</td><td align="right">بله</td></tr>
+<tr><td align="right">ساحل (Sahel)</td><td align="right">SIL OFL 1.1</td><td align="right">بله</td></tr>
+<tr><td align="right">آراد (Arad)</td><td align="right">SIL OFL 1.1</td><td align="right">بله</td></tr>
+<tr><td align="right">ایران‌سنس (IRANSans)</td><td align="right">تجاری (متعلق به سازنده)</td><td align="right">نه — اول روی سیستم نصبش کن</td></tr>
+</tbody>
+</table>
 
 همهٔ فونت‌های توکار به‌صورت WOFF2 داخل `desktop/plugin.js` جاسازی شدن؛ متن OFL در فایل `fonts/OFL.txt` هست. کد این ریپو تحت مجوز MIT منتشر شده (ببینید `LICENSE`)، فونت‌ها تحت مجوزهای OFL خودشون باقی می‌مونن.
 
