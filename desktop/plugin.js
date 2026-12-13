@@ -6415,7 +6415,7 @@ html[dir='rtl'] [role='switch'] { direction: ltr; }
 
 /* Menus render on the LTR chat page; right-align every menu item so Persian
    labels sit at the right edge with their icon beside them. */
-[role='menuitem'] { direction: rtl; justify-content: flex-start; }
+[role='menuitem'], [data-slot='dropdown-menu-item'], [data-slot='context-menu-item'] { direction: rtl !important; justify-content: flex-start !important; }
 
 /* In-app toasts inherit the chat page's LTR direction; Persian toast and
    alert text must render RTL regardless of the page it appears on. */
@@ -6760,6 +6760,8 @@ export default {
      * pack can never reach them. Translate those exact labels at runtime,
      * outside chat content/code. Layout/dir stay LTR (rtl:false pack). */
     const HARD_FA = {
+    "New chat with this agent": "گفتگوی جدید با این عامل",
+
     "Hidden, not muted": "پنهان، نه بی‌صدا",
     "Removes this agent from your chat list only.": "این عامل را فقط از فهرست گفتگوی شما حذف می‌کند.",
     "Its chats stay in search, and it keeps working.": "گفتگوهایش در جستجو می‌مانند و به کارش ادامه می‌دهد.",
@@ -7329,7 +7331,7 @@ export default {
             const inlineOnly = [...blk.children].every(c => ['SPAN','B','STRONG','EM','I','A','SMALL','BR'].includes(c.tagName))
             if (bFa >= bLat && bFa > 0 && inlineOnly) { blk.setAttribute('dir', 'rtl'); blk.style.unicodeBidi = 'normal' }
           }
-          const mi = el.closest && el.closest('[role="menuitem"]')
+          const mi = el.closest && el.closest('[role="menuitem"], [data-slot="dropdown-menu-item"], [data-slot="context-menu-item"]')
           if (mi && mi.getAttribute('dir') !== 'rtl') {
             const mt = mi.textContent || ''
             const mFa = (mt.match(/[\u0600-\u06FF]/g) || []).length
