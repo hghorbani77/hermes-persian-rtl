@@ -6413,6 +6413,10 @@ html[data-persian-rtl='font'] {
    (they contain no text, so nothing else changes). */
 html[dir='rtl'] [role='switch'] { direction: ltr; }
 
+/* Menus render on the LTR chat page; right-align every menu item so Persian
+   labels sit at the right edge with their icon beside them. */
+[role='menuitem'] { direction: rtl; justify-content: flex-end; }
+
 /* In-app toasts inherit the chat page's LTR direction; Persian toast and
    alert text must render RTL regardless of the page it appears on. */
 [data-sonner-toast], [role='alert'] { direction: rtl; text-align: right; }
@@ -6756,6 +6760,10 @@ export default {
      * pack can never reach them. Translate those exact labels at runtime,
      * outside chat content/code. Layout/dir stay LTR (rtl:false pack). */
     const HARD_FA = {
+    "New section...": "بخش جدید...",
+    "New section…": "بخش جدید…",
+    "New section": "بخش جدید",
+
     "Edit…": "ویرایش…",
     "Manage groups…": "مدیریت گروه‌ها…",
     "Edit": "ویرایش",
