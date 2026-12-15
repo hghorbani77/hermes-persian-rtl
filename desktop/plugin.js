@@ -7448,7 +7448,7 @@ export default {
             const bt = blk.textContent || ''
             const bFa = (bt.split(/\s+/).filter(t => /[\u0600-\u06FF]/.test(t)).length)
             const bLat = (bt.split(/\s+/).filter(t => /[A-Za-z]/.test(t)).length)
-            const inlineOnly = [...blk.children].every(c => ['SPAN','B','STRONG','EM','I','A','SMALL','BR'].includes(c.tagName))
+            const inlineOnly = [...blk.children].every(c => ['SPAN','B','STRONG','EM','I','A','SMALL','BR','CODE','KBD','MARK'].includes(c.tagName))
             if (bFa >= bLat && bFa > 0 && inlineOnly) { blk.setAttribute('dir', 'rtl'); blk.style.unicodeBidi = 'normal' }
           }
           const mi = el.closest && el.closest('[role="menuitem"], [data-slot="dropdown-menu-item"], [data-slot="context-menu-item"]')
@@ -7478,12 +7478,12 @@ export default {
           if (hit) el.textContent = hit
         }
       })
-      document.querySelectorAll('[data-slot="aui_assistant-message-content"] p, [data-slot="aui_assistant-message-content"] li, [data-slot="aui_assistant-message-content"] blockquote, [data-slot="aui_user-inline-text"] p').forEach(el => {
+      document.querySelectorAll('[data-slot="aui_assistant-message-content"] p, [data-slot="aui_assistant-message-content"] li, [data-slot="aui_assistant-message-content"] blockquote, [data-slot="aui_user-inline-text"] p, [data-slot*="message"] p, [data-slot*="thread"] p, main p, [role="main"] p').forEach(el => {
         const txt = el.textContent || ''
         if (!hasFa(txt)) return
         const faN = (txt.split(/\s+/).filter(t => /[\u0600-\u06FF]/.test(t)).length)
         const latN = (txt.split(/\s+/).filter(t => /[A-Za-z]/.test(t)).length)
-        if (faN >= latN) {
+        if (faN >= 2 && faN * 2 >= latN) {
           if (el.dataset.faDir !== 'rtl') { el.dataset.faDir = 'rtl'; el.setAttribute('dir', 'rtl'); el.style.unicodeBidi = 'normal'; el.style.textAlign = 'right' }
         } else if (el.dataset.faDir === 'rtl') {
           delete el.dataset.faDir; el.removeAttribute('dir'); el.style.unicodeBidi = ''; el.style.textAlign = ''
