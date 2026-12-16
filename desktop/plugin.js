@@ -6725,7 +6725,6 @@ export default {
       // One attribute carries the font decision; the app's own dir/lang state
       // is left entirely alone (it is driven by the locale picker).
       root.dataset.persianRtl = p.font ? (p.scope === 'chat' ? 'chat' : 'font') : 'off'
-      if (/^(ROWDBG|DIRDBG|DG|FFDBG|FBDBG|SBDBG|H1DBG)/.test(document.title)) document.title = 'Hermes'
       if (p.font) {
         const fam = FONT_FAMILIES[p.fontFamily] || FONT_FAMILY
         root.style.setProperty('--fa-font-family', `'${fam}'`)
